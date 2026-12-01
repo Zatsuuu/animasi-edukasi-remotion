@@ -1,0 +1,38 @@
+{
+  "name": "animasi-kenapa-sulit-bangun-pagi",
+  "version": "1.0.0",
+  "description": "Animasi edukasi TikTok 3D Hybrid 2D: Kenapa Kita Sulit Bangun Pagi? (Remotion + React Three Fiber)",
+  "scripts": {
+    "render": "tsx scripts/render.ts",
+    "preview": "tsx scripts/preview.ts",
+    "assets": "tsx scripts/prepare.ts",
+    "subtitles": "tsx scripts/subtitles.ts",
+    "sfx": "tsx scripts/lib/synth.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "1.1.0",
+    "@ffprobe-installer/ffprobe": "1.4.2",
+    "@react-three/fiber": "8.18.0",
+    "@remotion/captions": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/install-whisper-cpp": "4.0.547",
+    "@remotion/three": "4.0.547",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.547",
+    "three": "0.169.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.9.0",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@types/three": "0.169.0",
+    "tsx": "4.19.2",
+    "typescript": "5.6.3"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}

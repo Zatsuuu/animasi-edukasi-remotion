@@ -1,0 +1,1642 @@
+{
+  "meta": {
+    "source": "estimated",
+    "textSource": "script",
+    "audioDuration": 99.082438,
+    "generatedAt": "2026-11-27T01:56:27.841Z",
+    "note": "Timestamp perkiraan (belum dari Whisper). Jalankan \"npm run subtitles\" dengan koneksi internet untuk hasil Whisper."
+  },
+  "words": [
+    {
+      "text": "Pernah",
+      "start": 0.1,
+      "end": 0.454,
+      "sentence": 0
+    },
+    {
+      "text": "nggak",
+      "start": 0.454,
+      "end": 0.664,
+      "sentence": 0
+    },
+    {
+      "text": "sih,",
+      "start": 0.664,
+      "end": 0.874,
+      "sentence": 0
+    },
+    {
+      "text": "kamu",
+      "start": 0.874,
+      "end": 0.95,
+      "sentence": 0
+    },
+    {
+      "text": "sudah",
+      "start": 1.388,
+      "end": 1.743,
+      "sentence": 0
+    },
+    {
+      "text": "memasang",
+      "start": 1.743,
+      "end": 2.242,
+      "sentence": 0
+    },
+    {
+      "text": "alarm,",
+      "start": 2.242,
+      "end": 2.596,
+      "sentence": 0
+    },
+    {
+      "text": "tapi",
+      "start": 2.596,
+      "end": 2.75,
+      "sentence": 0
+    },
+    {
+      "text": "saat",
+      "start": 3.241,
+      "end": 3.451,
+      "sentence": 0
+    },
+    {
+      "text": "alarm",
+      "start": 3.451,
+      "end": 3.805,
+      "sentence": 0
+    },
+    {
+      "text": "berbunyi...",
+      "start": 3.805,
+      "end": 4.304,
+      "sentence": 0
+    },
+    {
+      "text": "rasanya",
+      "start": 4.304,
+      "end": 4.56,
+      "sentence": 0
+    },
+    {
+      "text": "berat",
+      "start": 5.123,
+      "end": 5.478,
+      "sentence": 0
+    },
+    {
+      "text": "banget",
+      "start": 5.478,
+      "end": 5.832,
+      "sentence": 0
+    },
+    {
+      "text": "untuk",
+      "start": 5.832,
+      "end": 6.186,
+      "sentence": 0
+    },
+    {
+      "text": "membuka",
+      "start": 6.186,
+      "end": 6.686,
+      "sentence": 0
+    },
+    {
+      "text": "mata?",
+      "start": 6.686,
+      "end": 7.04,
+      "sentence": 0
+    },
+    {
+      "text": "Padahal,",
+      "start": 7.92,
+      "end": 8.47,
+      "sentence": 1
+    },
+    {
+      "text": "kamu",
+      "start": 8.47,
+      "end": 8.72,
+      "sentence": 1
+    },
+    {
+      "text": "tahu",
+      "start": 9.02,
+      "end": 9.41,
+      "sentence": 1
+    },
+    {
+      "text": "harus",
+      "start": 9.41,
+      "end": 9.8,
+      "sentence": 1
+    },
+    {
+      "text": "segera",
+      "start": 9.8,
+      "end": 10.35,
+      "sentence": 1
+    },
+    {
+      "text": "bangun!",
+      "start": 10.35,
+      "end": 10.74,
+      "sentence": 1
+    },
+    {
+      "text": "Ternyata,",
+      "start": 11.9,
+      "end": 12.441,
+      "sentence": 2
+    },
+    {
+      "text": "ada",
+      "start": 12.441,
+      "end": 12.6,
+      "sentence": 2
+    },
+    {
+      "text": "alasan",
+      "start": 13.076,
+      "end": 13.617,
+      "sentence": 2
+    },
+    {
+      "text": "ilmiah",
+      "start": 13.617,
+      "end": 14.002,
+      "sentence": 2
+    },
+    {
+      "text": "di",
+      "start": 14.002,
+      "end": 14.23,
+      "sentence": 2
+    },
+    {
+      "text": "balik",
+      "start": 14.23,
+      "end": 14.614,
+      "sentence": 2
+    },
+    {
+      "text": "kebiasaan",
+      "start": 14.614,
+      "end": 15.155,
+      "sentence": 2
+    },
+    {
+      "text": "ini.",
+      "start": 15.155,
+      "end": 15.54,
+      "sentence": 2
+    },
+    {
+      "text": "Salah",
+      "start": 16.37,
+      "end": 16.745,
+      "sentence": 3
+    },
+    {
+      "text": "satunya",
+      "start": 16.745,
+      "end": 17.274,
+      "sentence": 3
+    },
+    {
+      "text": "adalah",
+      "start": 17.274,
+      "end": 17.803,
+      "sentence": 3
+    },
+    {
+      "text": "jam",
+      "start": 17.803,
+      "end": 18.025,
+      "sentence": 3
+    },
+    {
+      "text": "biologis",
+      "start": 18.025,
+      "end": 18.554,
+      "sentence": 3
+    },
+    {
+      "text": "tubuh,",
+      "start": 18.554,
+      "end": 18.82,
+      "sentence": 3
+    },
+    {
+      "text": "atau",
+      "start": 19.249,
+      "end": 19.625,
+      "sentence": 3
+    },
+    {
+      "text": "yang",
+      "start": 19.625,
+      "end": 19.847,
+      "sentence": 3
+    },
+    {
+      "text": "disebut",
+      "start": 19.847,
+      "end": 20.376,
+      "sentence": 3
+    },
+    {
+      "text": "ritme",
+      "start": 20.376,
+      "end": 20.751,
+      "sentence": 3
+    },
+    {
+      "text": "sirkadian.",
+      "start": 20.751,
+      "end": 21.28,
+      "sentence": 3
+    },
+    {
+      "text": "Jam",
+      "start": 22.37,
+      "end": 22.579,
+      "sentence": 4
+    },
+    {
+      "text": "biologis",
+      "start": 22.579,
+      "end": 23.077,
+      "sentence": 4
+    },
+    {
+      "text": "ini",
+      "start": 23.077,
+      "end": 23.43,
+      "sentence": 4
+    },
+    {
+      "text": "mengatur",
+      "start": 23.43,
+      "end": 23.927,
+      "sentence": 4
+    },
+    {
+      "text": "kapan",
+      "start": 23.927,
+      "end": 24.281,
+      "sentence": 4
+    },
+    {
+      "text": "tubuh",
+      "start": 24.281,
+      "end": 24.634,
+      "sentence": 4
+    },
+    {
+      "text": "merasa",
+      "start": 24.634,
+      "end": 25.132,
+      "sentence": 4
+    },
+    {
+      "text": "mengantuk",
+      "start": 25.132,
+      "end": 25.47,
+      "sentence": 4
+    },
+    {
+      "text": "dan",
+      "start": 25.929,
+      "end": 26.138,
+      "sentence": 4
+    },
+    {
+      "text": "kapan",
+      "start": 26.138,
+      "end": 26.492,
+      "sentence": 4
+    },
+    {
+      "text": "tubuh",
+      "start": 26.492,
+      "end": 26.845,
+      "sentence": 4
+    },
+    {
+      "text": "siap",
+      "start": 26.845,
+      "end": 27.054,
+      "sentence": 4
+    },
+    {
+      "text": "beraktivitas.",
+      "start": 27.054,
+      "end": 27.84,
+      "sentence": 4
+    },
+    {
+      "text": "Jadi,",
+      "start": 28.72,
+      "end": 29.068,
+      "sentence": 5
+    },
+    {
+      "text": "kalau",
+      "start": 29.068,
+      "end": 29.416,
+      "sentence": 5
+    },
+    {
+      "text": "kamu",
+      "start": 29.416,
+      "end": 29.764,
+      "sentence": 5
+    },
+    {
+      "text": "sering",
+      "start": 29.764,
+      "end": 30.112,
+      "sentence": 5
+    },
+    {
+      "text": "tidur",
+      "start": 30.112,
+      "end": 30.46,
+      "sentence": 5
+    },
+    {
+      "text": "terlalu",
+      "start": 30.46,
+      "end": 30.95,
+      "sentence": 5
+    },
+    {
+      "text": "malam,",
+      "start": 30.95,
+      "end": 31.298,
+      "sentence": 5
+    },
+    {
+      "text": "tubuhmu",
+      "start": 31.298,
+      "end": 31.348,
+      "sentence": 5
+    },
+    {
+      "text": "belum",
+      "start": 32.158,
+      "end": 32.506,
+      "sentence": 5
+    },
+    {
+      "text": "tentu",
+      "start": 32.506,
+      "end": 32.854,
+      "sentence": 5
+    },
+    {
+      "text": "siap",
+      "start": 32.854,
+      "end": 33.06,
+      "sentence": 5
+    },
+    {
+      "text": "bangun",
+      "start": 33.06,
+      "end": 33.408,
+      "sentence": 5
+    },
+    {
+      "text": "saat",
+      "start": 33.408,
+      "end": 33.614,
+      "sentence": 5
+    },
+    {
+      "text": "pagi",
+      "start": 33.614,
+      "end": 33.962,
+      "sentence": 5
+    },
+    {
+      "text": "tiba.",
+      "start": 33.962,
+      "end": 34.31,
+      "sentence": 5
+    },
+    {
+      "text": "Selain",
+      "start": 35.51,
+      "end": 35.894,
+      "sentence": 6
+    },
+    {
+      "text": "itu,",
+      "start": 35.894,
+      "end": 36.24,
+      "sentence": 6
+    },
+    {
+      "text": "ada",
+      "start": 36.419,
+      "end": 36.803,
+      "sentence": 6
+    },
+    {
+      "text": "yang",
+      "start": 36.803,
+      "end": 37.03,
+      "sentence": 6
+    },
+    {
+      "text": "namanya",
+      "start": 37.03,
+      "end": 37.571,
+      "sentence": 6
+    },
+    {
+      "text": "sleep",
+      "start": 37.571,
+      "end": 37.799,
+      "sentence": 6
+    },
+    {
+      "text": "inertia.",
+      "start": 37.799,
+      "end": 38.34,
+      "sentence": 6
+    },
+    {
+      "text": "Ini",
+      "start": 39.01,
+      "end": 39.335,
+      "sentence": 7
+    },
+    {
+      "text": "adalah",
+      "start": 39.335,
+      "end": 39.793,
+      "sentence": 7
+    },
+    {
+      "text": "kondisi",
+      "start": 39.793,
+      "end": 40.25,
+      "sentence": 7
+    },
+    {
+      "text": "ketika",
+      "start": 40.25,
+      "end": 40.708,
+      "sentence": 7
+    },
+    {
+      "text": "otak",
+      "start": 40.708,
+      "end": 41.033,
+      "sentence": 7
+    },
+    {
+      "text": "masih",
+      "start": 41.033,
+      "end": 41.358,
+      "sentence": 7
+    },
+    {
+      "text": "terasa",
+      "start": 41.358,
+      "end": 41.815,
+      "sentence": 7
+    },
+    {
+      "text": "lambat",
+      "start": 41.815,
+      "end": 42.14,
+      "sentence": 7
+    },
+    {
+      "text": "dan",
+      "start": 42.14,
+      "end": 42.333,
+      "sentence": 7
+    },
+    {
+      "text": "bingung",
+      "start": 42.333,
+      "end": 42.57,
+      "sentence": 7
+    },
+    {
+      "text": "sesaat",
+      "start": 42.868,
+      "end": 43.192,
+      "sentence": 7
+    },
+    {
+      "text": "setelah",
+      "start": 43.192,
+      "end": 43.65,
+      "sentence": 7
+    },
+    {
+      "text": "bangun",
+      "start": 43.65,
+      "end": 43.975,
+      "sentence": 7
+    },
+    {
+      "text": "tidur.",
+      "start": 43.975,
+      "end": 44.3,
+      "sentence": 7
+    },
+    {
+      "text": "Makanya,",
+      "start": 45.13,
+      "end": 45.601,
+      "sentence": 8
+    },
+    {
+      "text": "meskipun",
+      "start": 45.601,
+      "end": 45.81,
+      "sentence": 8
+    },
+    {
+      "text": "mata",
+      "start": 46.232,
+      "end": 46.566,
+      "sentence": 8
+    },
+    {
+      "text": "sudah",
+      "start": 46.566,
+      "end": 46.901,
+      "sentence": 8
+    },
+    {
+      "text": "terbuka,",
+      "start": 46.901,
+      "end": 47.371,
+      "sentence": 8
+    },
+    {
+      "text": "tubuh",
+      "start": 47.371,
+      "end": 47.61,
+      "sentence": 8
+    },
+    {
+      "text": "masih",
+      "start": 48.016,
+      "end": 48.35,
+      "sentence": 8
+    },
+    {
+      "text": "terasa",
+      "start": 48.35,
+      "end": 48.821,
+      "sentence": 8
+    },
+    {
+      "text": "sangat",
+      "start": 48.821,
+      "end": 49.156,
+      "sentence": 8
+    },
+    {
+      "text": "berat.",
+      "start": 49.156,
+      "end": 49.49,
+      "sentence": 8
+    },
+    {
+      "text": "Rasanya",
+      "start": 50.3,
+      "end": 50.79,
+      "sentence": 9
+    },
+    {
+      "text": "seperti",
+      "start": 50.79,
+      "end": 51.279,
+      "sentence": 9
+    },
+    {
+      "text": "otak",
+      "start": 51.279,
+      "end": 51.627,
+      "sentence": 9
+    },
+    {
+      "text": "masih",
+      "start": 51.627,
+      "end": 51.974,
+      "sentence": 9
+    },
+    {
+      "text": "minta",
+      "start": 51.974,
+      "end": 52.322,
+      "sentence": 9
+    },
+    {
+      "text": "waktu",
+      "start": 52.322,
+      "end": 52.67,
+      "sentence": 9
+    },
+    {
+      "text": "tambahan",
+      "start": 52.67,
+      "end": 53.159,
+      "sentence": 9
+    },
+    {
+      "text": "untuk",
+      "start": 53.159,
+      "end": 53.507,
+      "sentence": 9
+    },
+    {
+      "text": "beristirahat!",
+      "start": 53.507,
+      "end": 54.28,
+      "sentence": 9
+    },
+    {
+      "text": "Kebiasaan",
+      "start": 55.63,
+      "end": 56.168,
+      "sentence": 10
+    },
+    {
+      "text": "bermain",
+      "start": 56.168,
+      "end": 56.55,
+      "sentence": 10
+    },
+    {
+      "text": "ponsel",
+      "start": 56.55,
+      "end": 56.933,
+      "sentence": 10
+    },
+    {
+      "text": "sampai",
+      "start": 56.933,
+      "end": 57.315,
+      "sentence": 10
+    },
+    {
+      "text": "larut",
+      "start": 57.315,
+      "end": 57.697,
+      "sentence": 10
+    },
+    {
+      "text": "malam",
+      "start": 57.697,
+      "end": 58.079,
+      "sentence": 10
+    },
+    {
+      "text": "juga",
+      "start": 58.079,
+      "end": 58.461,
+      "sentence": 10
+    },
+    {
+      "text": "bisa",
+      "start": 58.461,
+      "end": 58.844,
+      "sentence": 10
+    },
+    {
+      "text": "memperburuk",
+      "start": 58.844,
+      "end": 59.538,
+      "sentence": 10
+    },
+    {
+      "text": "keadaan.",
+      "start": 59.538,
+      "end": 59.92,
+      "sentence": 10
+    },
+    {
+      "text": "Cahaya",
+      "start": 60.71,
+      "end": 61.174,
+      "sentence": 11
+    },
+    {
+      "text": "dari",
+      "start": 61.174,
+      "end": 61.504,
+      "sentence": 11
+    },
+    {
+      "text": "layar",
+      "start": 61.504,
+      "end": 61.834,
+      "sentence": 11
+    },
+    {
+      "text": "dapat",
+      "start": 61.834,
+      "end": 62.163,
+      "sentence": 11
+    },
+    {
+      "text": "mengganggu",
+      "start": 62.163,
+      "end": 62.627,
+      "sentence": 11
+    },
+    {
+      "text": "sinyal",
+      "start": 62.627,
+      "end": 62.957,
+      "sentence": 11
+    },
+    {
+      "text": "alami",
+      "start": 62.957,
+      "end": 63.421,
+      "sentence": 11
+    },
+    {
+      "text": "tubuh",
+      "start": 63.421,
+      "end": 63.751,
+      "sentence": 11
+    },
+    {
+      "text": "untuk",
+      "start": 63.751,
+      "end": 64.081,
+      "sentence": 11
+    },
+    {
+      "text": "bersiap",
+      "start": 64.081,
+      "end": 64.41,
+      "sentence": 11
+    },
+    {
+      "text": "tidur.",
+      "start": 64.41,
+      "end": 64.74,
+      "sentence": 11
+    },
+    {
+      "text": "Lalu,",
+      "start": 65.93,
+      "end": 66.299,
+      "sentence": 12
+    },
+    {
+      "text": "bagaimana",
+      "start": 66.299,
+      "end": 66.97,
+      "sentence": 12
+    },
+    {
+      "text": "cara",
+      "start": 66.97,
+      "end": 67.339,
+      "sentence": 12
+    },
+    {
+      "text": "mengatasinya?",
+      "start": 67.339,
+      "end": 68.16,
+      "sentence": 12
+    },
+    {
+      "text": "Cobalah",
+      "start": 69.33,
+      "end": 69.814,
+      "sentence": 13
+    },
+    {
+      "text": "tidur",
+      "start": 69.814,
+      "end": 70.157,
+      "sentence": 13
+    },
+    {
+      "text": "dan",
+      "start": 70.157,
+      "end": 70.36,
+      "sentence": 13
+    },
+    {
+      "text": "bangun",
+      "start": 70.36,
+      "end": 70.704,
+      "sentence": 13
+    },
+    {
+      "text": "pada",
+      "start": 70.704,
+      "end": 71.047,
+      "sentence": 13
+    },
+    {
+      "text": "jam",
+      "start": 71.047,
+      "end": 71.251,
+      "sentence": 13
+    },
+    {
+      "text": "yang",
+      "start": 71.251,
+      "end": 71.454,
+      "sentence": 13
+    },
+    {
+      "text": "sama",
+      "start": 71.454,
+      "end": 71.797,
+      "sentence": 13
+    },
+    {
+      "text": "setiap",
+      "start": 71.797,
+      "end": 72.141,
+      "sentence": 13
+    },
+    {
+      "text": "hari,",
+      "start": 72.141,
+      "end": 72.484,
+      "sentence": 13
+    },
+    {
+      "text": "kurangi",
+      "start": 72.484,
+      "end": 72.534,
+      "sentence": 13
+    },
+    {
+      "text": "penggunaan",
+      "start": 73.438,
+      "end": 73.922,
+      "sentence": 13
+    },
+    {
+      "text": "ponsel",
+      "start": 73.922,
+      "end": 74.265,
+      "sentence": 13
+    },
+    {
+      "text": "sebelum",
+      "start": 74.265,
+      "end": 74.749,
+      "sentence": 13
+    },
+    {
+      "text": "tidur,",
+      "start": 74.749,
+      "end": 75.092,
+      "sentence": 13
+    },
+    {
+      "text": "dan",
+      "start": 75.092,
+      "end": 75.142,
+      "sentence": 13
+    },
+    {
+      "text": "pastikan",
+      "start": 75.615,
+      "end": 76.099,
+      "sentence": 13
+    },
+    {
+      "text": "kamu",
+      "start": 76.099,
+      "end": 76.443,
+      "sentence": 13
+    },
+    {
+      "text": "mendapatkan",
+      "start": 76.443,
+      "end": 77.066,
+      "sentence": 13
+    },
+    {
+      "text": "waktu",
+      "start": 77.066,
+      "end": 77.41,
+      "sentence": 13
+    },
+    {
+      "text": "tidur",
+      "start": 77.41,
+      "end": 77.753,
+      "sentence": 13
+    },
+    {
+      "text": "yang",
+      "start": 77.753,
+      "end": 77.957,
+      "sentence": 13
+    },
+    {
+      "text": "cukup.",
+      "start": 77.957,
+      "end": 78.3,
+      "sentence": 13
+    },
+    {
+      "text": "Nah,",
+      "start": 79.49,
+      "end": 79.739,
+      "sentence": 14
+    },
+    {
+      "text": "sekarang",
+      "start": 79.739,
+      "end": 80.331,
+      "sentence": 14
+    },
+    {
+      "text": "jujur",
+      "start": 80.331,
+      "end": 80.751,
+      "sentence": 14
+    },
+    {
+      "text": "deh!",
+      "start": 80.751,
+      "end": 81,
+      "sentence": 14
+    },
+    {
+      "text": "Kamu",
+      "start": 81.63,
+      "end": 82.031,
+      "sentence": 15
+    },
+    {
+      "text": "tim",
+      "start": 82.031,
+      "end": 82.269,
+      "sentence": 15
+    },
+    {
+      "text": "yang",
+      "start": 82.269,
+      "end": 82.506,
+      "sentence": 15
+    },
+    {
+      "text": "langsung",
+      "start": 82.506,
+      "end": 82.907,
+      "sentence": 15
+    },
+    {
+      "text": "bangun",
+      "start": 82.907,
+      "end": 83.309,
+      "sentence": 15
+    },
+    {
+      "text": "saat",
+      "start": 83.309,
+      "end": 83.546,
+      "sentence": 15
+    },
+    {
+      "text": "alarm",
+      "start": 83.546,
+      "end": 83.947,
+      "sentence": 15
+    },
+    {
+      "text": "berbunyi,",
+      "start": 83.947,
+      "end": 84.46,
+      "sentence": 15
+    },
+    {
+      "text": "atau",
+      "start": 84.873,
+      "end": 85.274,
+      "sentence": 15
+    },
+    {
+      "text": "tim",
+      "start": 85.274,
+      "end": 85.511,
+      "sentence": 15
+    },
+    {
+      "text": "yang",
+      "start": 85.511,
+      "end": 85.749,
+      "sentence": 15
+    },
+    {
+      "text": "bilang...",
+      "start": 85.749,
+      "end": 86.15,
+      "sentence": 15
+    },
+    {
+      "text": "Lima",
+      "start": 86.62,
+      "end": 87.12,
+      "sentence": 16
+    },
+    {
+      "text": "menit",
+      "start": 87.12,
+      "end": 87.62,
+      "sentence": 16
+    },
+    {
+      "text": "lagi...",
+      "start": 87.62,
+      "end": 88.12,
+      "sentence": 16
+    },
+    {
+      "text": "Coba",
+      "start": 88.86,
+      "end": 89.165,
+      "sentence": 17
+    },
+    {
+      "text": "tulis",
+      "start": 89.165,
+      "end": 89.471,
+      "sentence": 17
+    },
+    {
+      "text": "di",
+      "start": 89.471,
+      "end": 89.652,
+      "sentence": 17
+    },
+    {
+      "text": "kolom",
+      "start": 89.652,
+      "end": 89.957,
+      "sentence": 17
+    },
+    {
+      "text": "komentar,",
+      "start": 89.957,
+      "end": 90.33,
+      "sentence": 17
+    },
+    {
+      "text": "kamu",
+      "start": 90.517,
+      "end": 90.823,
+      "sentence": 17
+    },
+    {
+      "text": "tim",
+      "start": 90.823,
+      "end": 91.004,
+      "sentence": 17
+    },
+    {
+      "text": "yang",
+      "start": 91.004,
+      "end": 91.185,
+      "sentence": 17
+    },
+    {
+      "text": "mana!",
+      "start": 91.185,
+      "end": 91.49,
+      "sentence": 17
+    },
+    {
+      "text": "Jangan",
+      "start": 92.5,
+      "end": 92.823,
+      "sentence": 18
+    },
+    {
+      "text": "lupa",
+      "start": 92.823,
+      "end": 93.146,
+      "sentence": 18
+    },
+    {
+      "text": "follow",
+      "start": 93.146,
+      "end": 93.47,
+      "sentence": 18
+    },
+    {
+      "text": "kalau",
+      "start": 93.47,
+      "end": 93.793,
+      "sentence": 18
+    },
+    {
+      "text": "kamu",
+      "start": 93.793,
+      "end": 94.116,
+      "sentence": 18
+    },
+    {
+      "text": "suka",
+      "start": 94.116,
+      "end": 94.439,
+      "sentence": 18
+    },
+    {
+      "text": "fakta-fakta",
+      "start": 94.439,
+      "end": 95.026,
+      "sentence": 18
+    },
+    {
+      "text": "menarik",
+      "start": 95.026,
+      "end": 95.482,
+      "sentence": 18
+    },
+    {
+      "text": "seperti",
+      "start": 95.482,
+      "end": 95.937,
+      "sentence": 18
+    },
+    {
+      "text": "ini.",
+      "start": 95.937,
+      "end": 96.26,
+      "sentence": 18
+    },
+    {
+      "text": "Sampai",
+      "start": 96.79,
+      "end": 97.149,
+      "sentence": 19
+    },
+    {
+      "text": "ketemu",
+      "start": 97.149,
+      "end": 97.655,
+      "sentence": 19
+    },
+    {
+      "text": "di",
+      "start": 97.655,
+      "end": 97.868,
+      "sentence": 19
+    },
+    {
+      "text": "video",
+      "start": 97.868,
+      "end": 98.227,
+      "sentence": 19
+    },
+    {
+      "text": "berikutnya!",
+      "start": 98.227,
+      "end": 98.88,
+      "sentence": 19
+    }
+  ],
+  "cues": [
+    {
+      "id": 0,
+      "start": 0.1,
+      "end": 0.874,
+      "sentence": 0,
+      "from": 0,
+      "to": 2,
+      "text": "Pernah nggak sih,"
+    },
+    {
+      "id": 1,
+      "start": 0.874,
+      "end": 2.596,
+      "sentence": 0,
+      "from": 3,
+      "to": 6,
+      "text": "kamu sudah memasang alarm,"
+    },
+    {
+      "id": 2,
+      "start": 2.596,
+      "end": 4.304,
+      "sentence": 0,
+      "from": 7,
+      "to": 10,
+      "text": "tapi saat alarm berbunyi..."
+    },
+    {
+      "id": 3,
+      "start": 4.304,
+      "end": 7.04,
+      "sentence": 0,
+      "from": 11,
+      "to": 16,
+      "text": "rasanya berat banget untuk membuka mata?"
+    },
+    {
+      "id": 4,
+      "start": 7.92,
+      "end": 10.74,
+      "sentence": 1,
+      "from": 17,
+      "to": 22,
+      "text": "Padahal, kamu tahu harus segera bangun!"
+    },
+    {
+      "id": 5,
+      "start": 11.9,
+      "end": 12.6,
+      "sentence": 2,
+      "from": 23,
+      "to": 24,
+      "text": "Ternyata, ada"
+    },
+    {
+      "id": 6,
+      "start": 13.076,
+      "end": 15.54,
+      "sentence": 2,
+      "from": 25,
+      "to": 30,
+      "text": "alasan ilmiah di balik kebiasaan ini."
+    },
+    {
+      "id": 7,
+      "start": 16.37,
+      "end": 18.554,
+      "sentence": 3,
+      "from": 31,
+      "to": 35,
+      "text": "Salah satunya adalah jam biologis"
+    },
+    {
+      "id": 8,
+      "start": 18.554,
+      "end": 20.751,
+      "sentence": 3,
+      "from": 36,
+      "to": 40,
+      "text": "tubuh, atau yang disebut ritme"
+    },
+    {
+      "id": 9,
+      "start": 20.751,
+      "end": 21.28,
+      "sentence": 3,
+      "from": 41,
+      "to": 41,
+      "text": "sirkadian."
+    },
+    {
+      "id": 10,
+      "start": 22.37,
+      "end": 24.281,
+      "sentence": 4,
+      "from": 42,
+      "to": 46,
+      "text": "Jam biologis ini mengatur kapan"
+    },
+    {
+      "id": 11,
+      "start": 24.281,
+      "end": 25.47,
+      "sentence": 4,
+      "from": 47,
+      "to": 49,
+      "text": "tubuh merasa mengantuk"
+    },
+    {
+      "id": 12,
+      "start": 25.929,
+      "end": 27.84,
+      "sentence": 4,
+      "from": 50,
+      "to": 54,
+      "text": "dan kapan tubuh siap beraktivitas."
+    },
+    {
+      "id": 13,
+      "start": 28.72,
+      "end": 30.46,
+      "sentence": 5,
+      "from": 55,
+      "to": 59,
+      "text": "Jadi, kalau kamu sering tidur"
+    },
+    {
+      "id": 14,
+      "start": 30.46,
+      "end": 31.348,
+      "sentence": 5,
+      "from": 60,
+      "to": 62,
+      "text": "terlalu malam, tubuhmu"
+    },
+    {
+      "id": 15,
+      "start": 32.158,
+      "end": 34.31,
+      "sentence": 5,
+      "from": 63,
+      "to": 69,
+      "text": "belum tentu siap bangun saat pagi tiba."
+    },
+    {
+      "id": 16,
+      "start": 35.51,
+      "end": 37.799,
+      "sentence": 6,
+      "from": 70,
+      "to": 75,
+      "text": "Selain itu, ada yang namanya sleep"
+    },
+    {
+      "id": 17,
+      "start": 37.799,
+      "end": 38.34,
+      "sentence": 6,
+      "from": 76,
+      "to": 76,
+      "text": "inertia."
+    },
+    {
+      "id": 18,
+      "start": 39.01,
+      "end": 41.033,
+      "sentence": 7,
+      "from": 77,
+      "to": 81,
+      "text": "Ini adalah kondisi ketika otak"
+    },
+    {
+      "id": 19,
+      "start": 41.033,
+      "end": 42.57,
+      "sentence": 7,
+      "from": 82,
+      "to": 86,
+      "text": "masih terasa lambat dan bingung"
+    },
+    {
+      "id": 20,
+      "start": 42.868,
+      "end": 44.3,
+      "sentence": 7,
+      "from": 87,
+      "to": 90,
+      "text": "sesaat setelah bangun tidur."
+    },
+    {
+      "id": 21,
+      "start": 45.13,
+      "end": 46.901,
+      "sentence": 8,
+      "from": 91,
+      "to": 94,
+      "text": "Makanya, meskipun mata sudah"
+    },
+    {
+      "id": 22,
+      "start": 46.901,
+      "end": 49.156,
+      "sentence": 8,
+      "from": 95,
+      "to": 99,
+      "text": "terbuka, tubuh masih terasa sangat"
+    },
+    {
+      "id": 23,
+      "start": 49.156,
+      "end": 49.49,
+      "sentence": 8,
+      "from": 100,
+      "to": 100,
+      "text": "berat."
+    },
+    {
+      "id": 24,
+      "start": 50.3,
+      "end": 52.322,
+      "sentence": 9,
+      "from": 101,
+      "to": 105,
+      "text": "Rasanya seperti otak masih minta"
+    },
+    {
+      "id": 25,
+      "start": 52.322,
+      "end": 54.28,
+      "sentence": 9,
+      "from": 106,
+      "to": 109,
+      "text": "waktu tambahan untuk beristirahat!"
+    },
+    {
+      "id": 26,
+      "start": 55.63,
+      "end": 57.315,
+      "sentence": 10,
+      "from": 110,
+      "to": 113,
+      "text": "Kebiasaan bermain ponsel sampai"
+    },
+    {
+      "id": 27,
+      "start": 57.315,
+      "end": 59.538,
+      "sentence": 10,
+      "from": 114,
+      "to": 118,
+      "text": "larut malam juga bisa memperburuk"
+    },
+    {
+      "id": 28,
+      "start": 59.538,
+      "end": 59.92,
+      "sentence": 10,
+      "from": 119,
+      "to": 119,
+      "text": "keadaan."
+    },
+    {
+      "id": 29,
+      "start": 60.71,
+      "end": 62.627,
+      "sentence": 11,
+      "from": 120,
+      "to": 124,
+      "text": "Cahaya dari layar dapat mengganggu"
+    },
+    {
+      "id": 30,
+      "start": 62.627,
+      "end": 64.74,
+      "sentence": 11,
+      "from": 125,
+      "to": 130,
+      "text": "sinyal alami tubuh untuk bersiap tidur."
+    },
+    {
+      "id": 31,
+      "start": 65.93,
+      "end": 68.16,
+      "sentence": 12,
+      "from": 131,
+      "to": 134,
+      "text": "Lalu, bagaimana cara mengatasinya?"
+    },
+    {
+      "id": 32,
+      "start": 69.33,
+      "end": 71.251,
+      "sentence": 13,
+      "from": 135,
+      "to": 140,
+      "text": "Cobalah tidur dan bangun pada jam"
+    },
+    {
+      "id": 33,
+      "start": 71.251,
+      "end": 72.484,
+      "sentence": 13,
+      "from": 141,
+      "to": 144,
+      "text": "yang sama setiap hari,"
+    },
+    {
+      "id": 34,
+      "start": 72.484,
+      "end": 74.749,
+      "sentence": 13,
+      "from": 145,
+      "to": 148,
+      "text": "kurangi penggunaan ponsel sebelum"
+    },
+    {
+      "id": 35,
+      "start": 74.749,
+      "end": 75.142,
+      "sentence": 13,
+      "from": 149,
+      "to": 150,
+      "text": "tidur, dan"
+    },
+    {
+      "id": 36,
+      "start": 75.615,
+      "end": 77.41,
+      "sentence": 13,
+      "from": 151,
+      "to": 154,
+      "text": "pastikan kamu mendapatkan waktu"
+    },
+    {
+      "id": 37,
+      "start": 77.41,
+      "end": 78.3,
+      "sentence": 13,
+      "from": 155,
+      "to": 157,
+      "text": "tidur yang cukup."
+    },
+    {
+      "id": 38,
+      "start": 79.49,
+      "end": 81,
+      "sentence": 14,
+      "from": 158,
+      "to": 161,
+      "text": "Nah, sekarang jujur deh!"
+    },
+    {
+      "id": 39,
+      "start": 81.63,
+      "end": 83.546,
+      "sentence": 15,
+      "from": 162,
+      "to": 167,
+      "text": "Kamu tim yang langsung bangun saat"
+    },
+    {
+      "id": 40,
+      "start": 83.546,
+      "end": 86.15,
+      "sentence": 15,
+      "from": 168,
+      "to": 173,
+      "text": "alarm berbunyi, atau tim yang bilang..."
+    },
+    {
+      "id": 41,
+      "start": 86.62,
+      "end": 88.12,
+      "sentence": 16,
+      "from": 174,
+      "to": 176,
+      "text": "Lima menit lagi..."
+    },
+    {
+      "id": 42,
+      "start": 88.86,
+      "end": 90.33,
+      "sentence": 17,
+      "from": 177,
+      "to": 181,
+      "text": "Coba tulis di kolom komentar,"
+    },
+    {
+      "id": 43,
+      "start": 90.517,
+      "end": 91.49,
+      "sentence": 17,
+      "from": 182,
+      "to": 185,
+      "text": "kamu tim yang mana!"
+    },
+    {
+      "id": 44,
+      "start": 92.5,
+      "end": 94.439,
+      "sentence": 18,
+      "from": 186,
+      "to": 191,
+      "text": "Jangan lupa follow kalau kamu suka"
+    },
+    {
+      "id": 45,
+      "start": 94.439,
+      "end": 96.26,
+      "sentence": 18,
+      "from": 192,
+      "to": 195,
+      "text": "fakta-fakta menarik seperti ini."
+    },
+    {
+      "id": 46,
+      "start": 96.79,
+      "end": 98.88,
+      "sentence": 19,
+      "from": 196,
+      "to": 200,
+      "text": "Sampai ketemu di video berikutnya!"
+    }
+  ]
+}

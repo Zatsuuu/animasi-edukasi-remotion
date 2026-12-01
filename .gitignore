@@ -1,0 +1,24 @@
+# Dependencies and temporary files
+node_modules/
+.cache/
+
+# Rendered output
+out/
+output/*.mp4
+
+# Private or third-party media (keep out of the public repository)
+reference/
+input/Audio_Elevenlabs.mp3
+public/audio/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local AI assistant skill copies
+.agents/
+.claude/
+
+# Personal project script (not published)
+input/Naskah_Lengkap_Animasi_TikTok_Kenapa_Sulit_Bangun_Pagi.txt
